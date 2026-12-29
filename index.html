@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Cityland</title>
+    <style>
+      html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b0b0f; }
+      #app { height: 100%; }
+      canvas { display: block; margin: 0 auto; }
+      .hint {
+        position: fixed; left: 12px; bottom: 12px;
+        color: #ddd; font: 13px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        background: rgba(0,0,0,.45); padding: 8px 10px; border-radius: 10px;
+        max-width: 520px;
+      }
+      .hint kbd{
+        background:#1b1b24;border:1px solid #333;padding:1px 6px;border-radius:6px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hint">
+      Move: <kbd>WASD</kbd>/<kbd>Arrows</kbd> • Enter/Exit car: <kbd>E</kbd> • Brake: <kbd>Space</kbd> • Shoot: <kbd>F</kbd>/<kbd>Click</kbd><br/>
+      Pick up the pistol near spawn. Police are neutral until attacked.
+    </div>
+    <!-- Vite dev entry. For production, run `npm run build` and serve `dist/`. -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
