@@ -45,4 +45,8 @@ Then open http://localhost:5173. To make a production build, run `npm run build`
 - `src/game/entities.ts`: player, cars, pedestrians and police
 - `src/game/wanted.ts`, `barricades.ts`, `bullets.ts`: wanted level, roadblocks and shooting
 
+## Licence
+
+Free to use, change and share, with no credit required ([0BSD](LICENSE)). Libraries installed by npm, such as Phaser, keep their own licences. The small random number function in `src/game/random.ts` is the widely used Mulberry32 algorithm.
+
 Made by [Samer Pharaon](https://pharaon.dev).
